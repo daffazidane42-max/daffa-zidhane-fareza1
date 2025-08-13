@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav {
+    z-index: 1000;
+    top: 0;
+    background-color: #4CAF50;
+    position: fixed;
+    padding: 0;
+    width: 100%;
+    padding: 10px 0 ;
+    z-index: 1000;
+    box-shadow: black;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0 ;
+    padding: 0;
+  }
+
+  nav ul li {
+    margin: 0 15px;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+  }
+  
+  h1 {
+    margin-bottom: 50px;
+    color: red;
+  }
+  
+  .card {
+    background-color: #4CAF50; /* warna hijau */
+    width: 250px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(170, 22, 22, 0.2);
+    text-align: center;
+  }
+  
+  .card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: white;
+    padding: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .card h2 {
+    color: rgb(0, 0, 0);
+    margin: 0;
+  }
+  h3 {
+    color: rgb(255, 240, 240);
+    margin: 0;
+  }
+  
+  section {
+    background-color: #4CAF50;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 0 10px black;
+  }
